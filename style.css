@@ -1,0 +1,249 @@
+/*LAYOUT*/
+
+* {
+    color: #222;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #ecf0f1;
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#app {
+    width: 340px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+#app-header {
+    text-align: center;
+    margin: 0 0 18px;
+}
+
+#app-header h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+#app-header .subtitle {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: #7f8c8d;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#app-footer {
+    text-align: center;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #ecf0f1;
+}
+
+#app-footer p {
+    margin: 0;
+    font-size: 11px;
+    color: #95a5a6;
+}
+
+section {
+    width: 300px;
+}
+
+
+/*GUI TOP*/
+
+#status-bar {
+    position: relative;
+    height: 40px;
+    background-color: #3498DB;
+    border-radius: 10px 10px 0 0;
+}
+
+#current-floor {
+    position: absolute;
+    top: 10px;
+    left: 100px;
+    font-size: 20px;
+}
+
+.arrow-up {
+    position: absolute;
+    top: 10px;
+    left: 160px;
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-bottom: 20px solid #222;
+}
+
+.arrow-down {
+    position: absolute;
+    top: 10px;
+    left: 130px;
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-top: 20px solid #222;
+}
+
+#pause {
+    position: absolute;
+    top: 10px;
+    left: 210px;
+    width: 20px;
+    height: 20px;
+    background-color: #e74c3c;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+
+/*GUI BOTTOM*/
+
+#bottom-section {
+    padding-top: 10px;
+}
+
+#bottom-section > div {
+    width: 100px;
+    float: left;
+    text-align: center;
+}
+
+span.title {
+    line-height: 50px;
+    background-color: #222;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.active {
+    background-color: #f39c12;
+}
+
+
+/*FLOORS*/
+
+.floor {
+    position: relative;
+    text-align: left;
+    border-bottom: 1px solid #222;
+    height: 20px;
+}
+
+.floor > .arrow-down {
+    top: 5px;
+    left: 60px;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid #222;
+}
+
+.floor > .arrow-up {
+    top: 5px;
+    left: 80px;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid #222;
+}
+
+.floor >.arrow-up:hover {
+    border-bottom-color: gray;
+    cursor: pointer;
+}
+
+.floor >.arrow-down:hover {
+    border-top-color: gray;
+    cursor: pointer;
+}
+
+
+/*ELEVATOR */
+
+table {
+    top: 40px;
+    position: relative;
+    margin: 0 auto;
+}
+
+td {
+    padding: 5px;
+    border: 1px solid #222;
+    text-align: center;
+    vertical-align: middle;
+    background-color: #3498DB;
+    border-radius: 5px;
+}
+
+td:hover {
+    background-color: #222;
+    color: white;
+    cursor: pointer;
+}
+
+
+/*ANIMATION */
+
+#levels {
+    position: relative;
+}
+
+#levels > div {
+    height: 20px;
+    width: 100%;
+    border-bottom: 1px dotted gray;
+}
+
+#box {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    transform: translateX(-50%);
+    background-color: #222;
+}
+
+
+/*COLOR CLASSES*/
+
+.floor > .up-yellow {
+    border-bottom-color: #f39c12;
+}
+
+.floor > .down-yellow {
+    border-top-color: #f39c12;
+}
+
+.button-yellow {
+    background-color: #f39c12;
+}
+
+/*MESSAGE*/
+
+#message {
+	color: #e74c3c;
+	clear: both;
+	width: 300px;
+	text-align: center;
+	padding: 20px 0;
+	opacity: 0;
+	transition: opacity 1s ease;
+	font-size: 14px;
+}
